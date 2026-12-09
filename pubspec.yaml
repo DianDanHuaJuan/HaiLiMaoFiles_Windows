@@ -1,0 +1,102 @@
+name: hailimaofiles
+description: "海狸猫文件 - 局域网 P2P 对等文件互传与 NAS"
+publish_to: 'none'
+version: 2.0.1+2
+# 项目源码协议；assets/ffmpeg.exe 与 media_kit/libmpv 为 LGPL，见 THIRD_PARTY.md / NOTICE
+license: Apache-2.0
+
+
+environment:
+  sdk: ^3.10.7
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # State Management
+  flutter_bloc: ^9.1.0
+
+  # Routing
+  go_router: ^15.1.2
+
+  # Network: server side
+  shelf: ^1.4.1
+  shelf_web_socket: ^3.0.0
+  web_socket_channel: ^3.0.3
+
+  # Network: client side
+  dio: ^5.8.0
+  connectivity_plus: ^6.1.4
+
+  # Crypto / TLS identity
+  cryptography: ^2.0.0
+  crypto: ^3.0.3
+  basic_utils: ^5.8.2
+
+  # Local storage (single SQLite, doc/01 §五)
+  sqflite: ^2.4.2
+  sqflite_common_ffi: 2.3.7
+  sqlite3: 2.9.4
+  shared_preferences: ^2.5.3
+  flutter_secure_storage: ^9.2.4
+  path: ^1.9.1
+  path_provider: ^2.1.5
+
+  # Files
+  file_picker: ^9.2.1
+  file_selector: ^1.1.0
+
+  # QR pairing
+  qr_flutter: ^4.0.0
+
+  # Images & video (preview / media kit)
+  extended_image: ^10.0.1
+  image: ^4.8.0
+  media_kit: ^1.2.6
+  media_kit_video: ^2.0.1
+  media_kit_libs_windows_video: ^1.0.11
+
+  # Device info
+  device_info_plus: ^12.0.0
+  package_info_plus: ^9.0.0
+  stream_channel: ^2.1.4
+
+  # Windows desktop shell
+  window_manager: ^0.5.1
+  system_tray: ^2.0.3
+  launch_at_startup: ^0.5.1
+  win32: ^5.15.0
+  ffi: ^2.2.0
+
+dependency_overrides:
+  sqlite3: 2.9.4
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  flutter_launcher_icons: ^0.14.4
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/ffmpeg.exe
+    # 托盘 / 热重载：与 windows/runner/resources/app_icon.ico 同图
+    - windows/runner/resources/app_icon.ico
+  fonts:
+    - family: NotoSansSC
+      fonts:
+        - asset: assets/fonts/NotoSansCJKsc-Regular.otf
+          weight: 400
+        - asset: assets/fonts/NotoSansCJKsc-Bold.otf
+          weight: 700
+
+# 从 assets/icon/app_icon.png 生成 Windows 窗口/任务栏 ico（与托盘同图）。
+flutter_launcher_icons:
+  android: false
+  ios: false
+  image_path: "assets/icon/app_icon.png"
+  windows:
+    generate: true
+    image_path: "assets/icon/app_icon.png"
+    icon_size: 256
