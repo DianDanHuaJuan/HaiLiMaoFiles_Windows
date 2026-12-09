@@ -1,14 +1,6 @@
 # 海狸猫文件（Windows）
 
-局域网 P2P 对等文件互传与 NAS（Flutter / Windows）。
-
-| 项 | 值 |
-|----|-----|
-| 产品名 | 海狸猫文件 |
-| Android applicationId（对照） | `com.hailimaofiles` |
-| 版本 | 见 `pubspec.yaml` |
-| 默认共享目录 | 与 Android 对齐：`HaiLiMaoFiles` |
-| 公开源码 | [HaiLiMaoFiles_Windows](https://github.com/DianDanHuaJuan/HaiLiMaoFiles_Windows) |
+将Windows设备变为局域网下的轻量级NAS的一款APP,支持文件上传下载预览，支持按媒体墙和目录访问，支持全盘访问，兼容以虚拟局域网实现的远程访问方式。
 
 ## 许可证
 
